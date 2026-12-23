@@ -14,6 +14,8 @@ class I18n {
 
     init() {
         this.loadTranslations(this.currentLang).then(() => {
+            // The planner draws its lists before this file arrives; tell it to draw them again.
+            setTimeout(() => window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang: this.currentLang } })), 0);
             this.updateUI();
         });
     }

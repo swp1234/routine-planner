@@ -1206,3 +1206,12 @@ input::placeholder {
 [data-theme="light"] .theme-toggle:hover {
     background: rgba(0, 0, 0, 0.1);
 }
+
+[data-domain="rest"] .header { background: var(--t-bg); }
+html[data-domain="rest"] .dx-stage { width: min(42%, 170px); margin: 4px auto -6px; }
+[data-domain="rest"] .quote-section { background: none; border: 0; }
+@media (max-width: 480px) {
+    .week-calendar { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+    .day-card { padding: 10px 2px; }
+    .day-number { font-size: 15px; }
+}

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark" data-dopabrain-theme="d" data-domain="rest">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required.">
     <meta name="dateModified" content="2026-09-05">
     <meta name="keywords" content="모닝루틴, 아침습관, 생산성, 루틴 관리, 타이머, 일상, 습관 형성">
-    <meta name="theme-color" content="#0f0f23">
+    <meta name="theme-color" content="#14233A">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Morning Routine">
@@ -103,6 +103,8 @@
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
     <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-release-contract="routine-planner-trust-2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <div class="app-loader" id="app-loader">
@@ -141,6 +143,7 @@
         </header>
 
         <!-- Daily Quote -->
+        <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/rest/routine-planner.svg" alt="" width="240" height="180"></div>
         <section class="quote-section">
             <p id="daily-quote" class="daily-quote" data-i18n="routine.defaultQuote">✨ "Start your day with purpose."</p>
             <p class="privacy-note" data-i18n="routine.boundary">Your routine stays in this browser. This tool does not use AI or promise an outcome.</p>
@@ -428,7 +431,6 @@
       <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 Related Articles</p>
       <div style="display:flex;flex-direction:column;gap:6px">
         <a href="/portal/blog/en/routine-planner-guide.html" data-routine-related style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Daily Routine Planner Guide - Build Better Habits</a>
-        <a href="/portal/blog/en/habit-tracker-guide.html" data-routine-related style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Habit Tracker Guide - Track Your Progress Daily</a>
       </div>
       <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="opacity:0.5;font-size:13px;text-decoration:none;color:inherit;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;box-sizing:border-box">← DopaBrain Home</a></p>
     </nav>
@@ -438,8 +440,6 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
         <a href="/pomodoro-timer/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⏱️</span><span data-i18n="related.pomodoroTimer" style="font-size:12px;font-weight:600;color:#a0a0b8;">Pomodoro Timer</span></a>
         <a href="/habit-tracker/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📋</span><span data-i18n="related.habitTracker" style="font-size:12px;font-weight:600;color:#a0a0b8;">Habit Tracker</span></a>
-        <a href="/todo-list/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">✅</span><span data-i18n="related.todoList" style="font-size:12px;font-weight:600;color:#a0a0b8;">Todo List</span></a>
-        <a href="/dday-counter/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📅</span><span data-i18n="related.ddayCounter" style="font-size:12px;font-weight:600;color:#a0a0b8;">D-Day Counter</span></a>
       </div>
     </div>
 
