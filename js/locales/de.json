@@ -124,5 +124,9 @@
     "habitTracker": "Gewohnheitstracker",
     "todoList": "Aufgabenliste",
     "ddayCounter": "D-Day-Zähler"
+  },
+  "head": {
+    "title": "Morgenroutine-Planer | DopaBrain",
+    "description": "Morgenroutinen- und Produktivitäts-App. Kostenlos im Browser, ohne Anmeldung."
   }
 }

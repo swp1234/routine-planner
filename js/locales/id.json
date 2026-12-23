@@ -124,5 +124,9 @@
     "habitTracker": "Pelacak Kebiasaan",
     "todoList": "Daftar Tugas",
     "ddayCounter": "Hitung Mundur"
+  },
+  "head": {
+    "title": "Perencana Rutinitas Pagi | DopaBrain",
+    "description": "Aplikasi rutinitas pagi dan produktivitas. Gratis di browser, tanpa mendaftar."
   }
 }

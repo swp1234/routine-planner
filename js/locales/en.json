@@ -124,5 +124,9 @@
     "habitTracker": "Habit Tracker",
     "todoList": "Todo List",
     "ddayCounter": "D-Day Counter"
+  },
+  "head": {
+    "title": "Morning Routine Planner - Free Daily Schedule | DopaBrain",
+    "description": "Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required."
   }
 }

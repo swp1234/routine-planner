@@ -124,5 +124,9 @@
     "habitTracker": "Alışkanlık Takibi",
     "todoList": "Yapılacaklar",
     "ddayCounter": "Geri Sayım"
+  },
+  "head": {
+    "title": "Sabah Rutini Planlayıcısı | DopaBrain",
+    "description": "Sabah rutini ve verimlilik uygulaması. Tarayıcıda ücretsiz, kayıt gerekmez."
   }
 }

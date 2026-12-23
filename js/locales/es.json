@@ -124,5 +124,9 @@
     "habitTracker": "Rastreador de hábitos",
     "todoList": "Lista de tareas",
     "ddayCounter": "Cuenta regresiva"
+  },
+  "head": {
+    "title": "Planificador de Rutina Matutina | DopaBrain",
+    "description": "Aplicación de rutina matutina y productividad. Gratis en tu navegador y sin registro."
   }
 }

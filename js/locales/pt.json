@@ -124,5 +124,9 @@
     "habitTracker": "Rastreador de hábitos",
     "todoList": "Lista de tarefas",
     "ddayCounter": "Contador D-Day"
+  },
+  "head": {
+    "title": "Planejador de Rotina Matinal | DopaBrain",
+    "description": "Aplicativo de rotina e produtividade matinal. Grátis no navegador e sem cadastro."
   }
 }

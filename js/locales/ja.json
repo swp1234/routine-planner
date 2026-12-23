@@ -124,5 +124,9 @@
     "habitTracker": "習慣トラッカー",
     "todoList": "ToDoリスト",
     "ddayCounter": "Dデイカウンター"
+  },
+  "head": {
+    "title": "モーニングルーチンプランナー | DopaBrain",
+    "description": "朝の習慣と生産性アプリ。 登録不要、ブラウザで無料で使えます。"
   }
 }

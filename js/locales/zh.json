@@ -124,5 +124,9 @@
     "habitTracker": "习惯追踪",
     "todoList": "待办清单",
     "ddayCounter": "倒数日"
+  },
+  "head": {
+    "title": "早晨日常规划器 | DopaBrain",
+    "description": "早晨日常管理应用。 无需注册，在浏览器中免费使用。"
   }
 }

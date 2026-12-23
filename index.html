@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required.">
+    <meta name="description" data-i18n="head.description" content="아침 루틴 관리 &amp; 생산성 앱. 가입 없이 브라우저에서 무료로 이용할 수 있어요.">
     <meta name="dateModified" content="2026-09-05">
     <meta name="keywords" content="모닝루틴, 아침습관, 생산성, 루틴 관리, 타이머, 일상, 습관 형성">
     <meta name="theme-color" content="#14233A">
@@ -98,7 +98,7 @@
     gtag('config', 'G-J8GSWM40TV');
     </script>
 
-    <title data-i18n="app.title">Morning Routine Planner - Free Daily Schedule | DopaBrain</title>
+    <title data-i18n="head.title">모닝 루틴 플래너 | DopaBrain</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
@@ -116,7 +116,7 @@
         <!-- Header -->
         <header class="header">
             <div class="header-top">
-                <h1 data-i18n="app.title">Morning Routine Planner</h1>
+                <h1 data-i18n="app.title">Morning Routine Planner - 모닝 루틴 플래너</h1>
                 <div class="header-controls">
                     <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
                     <button id="lang-toggle" class="btn-icon" title="Language">🌐</button>
@@ -145,18 +145,18 @@
         <!-- Daily Quote -->
         <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/rest/routine-planner.svg" alt="" width="240" height="180"></div>
         <section class="quote-section">
-            <p id="daily-quote" class="daily-quote" data-i18n="routine.defaultQuote">✨ "Start your day with purpose."</p>
-            <p class="privacy-note" data-i18n="routine.boundary">Your routine stays in this browser. This tool does not use AI or promise an outcome.</p>
+            <p id="daily-quote" class="daily-quote" data-i18n="routine.defaultQuote">✨ "하루를 목적 있게 시작하세요."</p>
+            <p class="privacy-note" data-i18n="routine.boundary">입력한 루틴은 이 브라우저에만 저장됩니다. AI 분석이나 성과 향상을 약속하지 않습니다.</p>
         </section>
 
         <!-- Main Content -->
         <main class="main" id="main-content">
             <!-- Tabs -->
             <div class="tabs">
-                <button class="tab-btn active" data-tab="planner" data-i18n="tab.planner">📋 Planner</button>
-                <button class="tab-btn" data-tab="timer" data-i18n="tab.timer">⏱️ Timer</button>
-                <button class="tab-btn" data-tab="calendar" data-i18n="tab.calendar">📅 Calendar</button>
-                <button class="tab-btn" data-tab="templates" data-i18n="tab.templates">⭐ Templates</button>
+                <button class="tab-btn active" data-tab="planner" data-i18n="tab.planner">📋 플래너</button>
+                <button class="tab-btn" data-tab="timer" data-i18n="tab.timer">⏱️ 타이머</button>
+                <button class="tab-btn" data-tab="calendar" data-i18n="tab.calendar">📅 캘린더</button>
+                <button class="tab-btn" data-tab="templates" data-i18n="tab.templates">⭐ 템플릿</button>
             </div>
 
             <!-- Tab: Planner -->
@@ -224,7 +224,7 @@
                             <option value="📝">📝 계획</option>
                         </select>
                         <div class="form-buttons">
-                            <button id="add-routine-confirm" class="btn-primary" data-i18n="button.add">추가</button>
+                            <button id="add-routine-confirm" class="btn-primary" data-i18n="button.add">+ 추가</button>
                             <button id="add-routine-cancel" class="btn-secondary" data-i18n="button.cancel">취소</button>
                         </div>
                     </div>
@@ -436,10 +436,10 @@
     </nav>
 
     <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
-      <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">More to Explore</h3>
+      <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">더 많은 콘텐츠</h3>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-        <a href="/pomodoro-timer/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⏱️</span><span data-i18n="related.pomodoroTimer" style="font-size:12px;font-weight:600;color:#a0a0b8;">Pomodoro Timer</span></a>
-        <a href="/habit-tracker/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📋</span><span data-i18n="related.habitTracker" style="font-size:12px;font-weight:600;color:#a0a0b8;">Habit Tracker</span></a>
+        <a href="/pomodoro-timer/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⏱️</span><span data-i18n="related.pomodoroTimer" style="font-size:12px;font-weight:600;color:#a0a0b8;">포모도로 타이머</span></a>
+        <a href="/habit-tracker/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📋</span><span data-i18n="related.habitTracker" style="font-size:12px;font-weight:600;color:#a0a0b8;">습관 트래커</span></a>
       </div>
     </div>
 
@@ -449,5 +449,6 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 </script>
+<script src="/portal/js/app-head.js" defer></script>
 </body>
 </html>
