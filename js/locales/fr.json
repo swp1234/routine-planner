@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Planificateur de Routine Matinale | DopaBrain",
-    "description": "Application de routine matinale et productivité. Gratuit dans le navigateur, sans inscription."
+    "description": "Application de routine matinale et productivité. Gratuit dans le navigateur, sans inscription.",
+    "name": "Planificateur de Routine Matinale"
+  },
+  "guide": {
+    "articles": "Article lié"
+  },
+  "a11y": {
+    "skip": "Aller au contenu"
   }
 }

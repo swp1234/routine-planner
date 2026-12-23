@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Perencana Rutinitas Pagi | DopaBrain",
-    "description": "Aplikasi rutinitas pagi dan produktivitas. Gratis di browser, tanpa mendaftar."
+    "description": "Aplikasi rutinitas pagi dan produktivitas. Gratis di browser, tanpa mendaftar.",
+    "name": "Perencana Rutinitas Pagi"
+  },
+  "guide": {
+    "articles": "Artikel terkait"
+  },
+  "a11y": {
+    "skip": "Langsung ke konten"
   }
 }

@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Sabah Rutini Planlayıcısı | DopaBrain",
-    "description": "Sabah rutini ve verimlilik uygulaması. Tarayıcıda ücretsiz, kayıt gerekmez."
+    "description": "Sabah rutini ve verimlilik uygulaması. Tarayıcıda ücretsiz, kayıt gerekmez.",
+    "name": "Sabah Rutini Planlayıcısı"
+  },
+  "guide": {
+    "articles": "İlgili yazı"
+  },
+  "a11y": {
+    "skip": "İçeriğe geç"
   }
 }

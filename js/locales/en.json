@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Morning Routine Planner - Free Daily Schedule | DopaBrain",
-    "description": "Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required."
+    "description": "Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required.",
+    "name": "Morning Routine Planner"
+  },
+  "guide": {
+    "articles": "Related article"
+  },
+  "a11y": {
+    "skip": "Skip to content"
   }
 }

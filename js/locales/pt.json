@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Planejador de Rotina Matinal | DopaBrain",
-    "description": "Aplicativo de rotina e produtividade matinal. Grátis no navegador e sem cadastro."
+    "description": "Aplicativo de rotina e produtividade matinal. Grátis no navegador e sem cadastro.",
+    "name": "Planejador de Rotina Matinal"
+  },
+  "guide": {
+    "articles": "Artigo relacionado"
+  },
+  "a11y": {
+    "skip": "Pular para o conteúdo"
   }
 }

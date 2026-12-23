@@ -127,6 +127,13 @@
   },
   "head": {
     "title": "Morgenroutine-Planer | DopaBrain",
-    "description": "Morgenroutinen- und Produktivitäts-App. Kostenlos im Browser, ohne Anmeldung."
+    "description": "Morgenroutinen- und Produktivitäts-App. Kostenlos im Browser, ohne Anmeldung.",
+    "name": "Morgenroutine-Planer"
+  },
+  "guide": {
+    "articles": "Passender Artikel"
+  },
+  "a11y": {
+    "skip": "Zum Inhalt springen"
   }
 }

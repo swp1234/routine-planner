@@ -105,18 +105,19 @@
     <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
+<style>html:not([lang="en"]) [data-lang-only="en"]{display:none!important}</style>
 </head>
 <body data-release-contract="routine-planner-trust-2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <div class="app-loader" id="app-loader">
         <div class="loader-spinner"></div>
     </div>
-    <a href="#main-content" class="skip-link">Skip to content</a>
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
 
     <div class="container">
         <!-- Header -->
         <header class="header">
             <div class="header-top">
-                <h1 data-i18n="app.title">Morning Routine Planner - 모닝 루틴 플래너</h1>
+                <h1 data-i18n="head.name">모닝 루틴 플래너</h1>
                 <div class="header-controls">
                     <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
                     <button id="lang-toggle" class="btn-icon" title="Language">🌐</button>
@@ -428,11 +429,11 @@
 
     <!-- Related Articles & Portal Link -->
     <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
-      <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 Related Articles</p>
+      <p data-lang-only="en" style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 <span data-i18n="guide.articles">관련 글</span></p>
       <div style="display:flex;flex-direction:column;gap:6px">
-        <a href="/portal/blog/en/routine-planner-guide.html" data-routine-related style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Daily Routine Planner Guide - Build Better Habits</a>
+        <a href="/portal/blog/en/routine-planner-guide.html" data-lang-only="en" data-routine-related style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Daily Routine Planner Guide - Build Better Habits</a>
       </div>
-      <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="opacity:0.5;font-size:13px;text-decoration:none;color:inherit;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;box-sizing:border-box">← DopaBrain Home</a></p>
+      <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="opacity:0.5;font-size:13px;text-decoration:none;color:inherit;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;box-sizing:border-box">← DopaBrain</a></p>
     </nav>
 
     <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
