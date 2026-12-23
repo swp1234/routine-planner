@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Saltar al contenido"
+  },
+  "help": {
+    "title": "Cómo crear una rutina de mañana que te sirva",
+    "p1": "Fija la hora de levantarte y añade solo lo que de verdad haces antes de salir, con minutos realistas. El total muestra si te da tiempo. Si no llega, quita una tarea en vez de recortarlas todas.",
+    "p2": "¿No sabes por dónde empezar? Carga una plantilla de salud, productividad, meditación o deporte y cámbiala. Usa el temporizador para ver cuánto tarda cada tarea y, tras una semana, mira el calendario y conserva lo que cumpliste casi todos los días."
   }
 }

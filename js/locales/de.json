@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Zum Inhalt springen"
+  },
+  "help": {
+    "title": "So entsteht eine Morgenroutine, die passt",
+    "p1": "Lege deine Aufstehzeit fest und trage nur ein, was du vor dem Losgehen wirklich tust, mit ehrlichen Minuten. Die Summe zeigt, ob es passt. Wenn nicht, streiche lieber eine Aufgabe, statt alle zu kürzen.",
+    "p2": "Du weißt nicht, wo du anfangen sollst? Lade eine Vorlage für Gesundheit, Produktivität, Meditation oder Sport und passe sie an. Der Timer zeigt, wie lange alles wirklich dauert. Nach einer Woche behältst du mit Blick auf den Kalender, was an den meisten Tagen geklappt hat."
   }
 }

@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Aller au contenu"
+  },
+  "help": {
+    "title": "Construire une routine du matin qui vous convient",
+    "p1": "Choisissez votre heure de lever et ajoutez seulement ce que vous faites vraiment avant de partir, avec des durées honnêtes. Le total montre si cela tient. Sinon, retirez une tâche plutôt que de toutes les raccourcir.",
+    "p2": "Par où commencer ? Chargez un modèle santé, productivité, méditation ou sport, puis modifiez-le. Le minuteur montre la durée réelle de chaque tâche. Après une semaine, consultez le calendrier et gardez ce que vous avez réussi presque chaque jour."
   }
 }

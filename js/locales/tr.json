@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "İçeriğe geç"
+  },
+  "help": {
+    "title": "Size uyan bir sabah rutini nasıl kurulur",
+    "p1": "Kalkış saatinizi seçin ve çıkmadan önce gerçekten yaptığınız işleri dürüst sürelerle ekleyin. Toplam, vaktin yetip yetmediğini gösterir. Yetmiyorsa hepsini kısaltmak yerine bir işi çıkarın.",
+    "p2": "Nereden başlayacağınızı bilmiyorsanız sağlık, verimlilik, meditasyon ya da spor şablonunu yükleyip değiştirin. Zamanlayıcıyla her işin gerçekte ne kadar sürdüğünü görün; bir hafta sonra takvime bakıp çoğu gün yaptıklarınızı tutun."
   }
 }

@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Langsung ke konten"
+  },
+  "help": {
+    "title": "Cara menyusun rutinitas pagi yang cocok",
+    "p1": "Tentukan waktu bangun, lalu masukkan hanya hal yang benar-benar Anda lakukan sebelum berangkat dengan menit yang jujur. Totalnya menunjukkan apakah waktunya cukup. Jika tidak, hapus satu tugas daripada memendekkan semuanya.",
+    "p2": "Bingung mulai dari mana? Muat templat kesehatan, produktivitas, meditasi, atau olahraga, lalu ubah. Jalankan timer untuk melihat waktu sebenarnya, kemudian cek kalender setelah seminggu dan pertahankan yang berhasil di sebagian besar hari."
   }
 }

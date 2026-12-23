@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Skip to content"
+  },
+  "help": {
+    "title": "How to build a morning routine that fits",
+    "p1": "Set your wake-up time, then add only what you really do before leaving, with honest minutes for each task. The total shows whether it fits. If it does not, remove a task instead of shortening every one.",
+    "p2": "Not sure where to begin? Load a template for health, productivity, meditation or sport and change it. Run the timer to see how long each task truly takes, then check the calendar after a week and keep what you managed on most days."
   }
 }

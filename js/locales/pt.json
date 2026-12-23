@@ -135,5 +135,10 @@
   },
   "a11y": {
     "skip": "Pular para o conteúdo"
+  },
+  "help": {
+    "title": "Como montar uma rotina matinal que funcione",
+    "p1": "Defina a hora de acordar e inclua só o que você realmente faz antes de sair, com minutos honestos. O total mostra se cabe no tempo. Se não couber, tire uma tarefa em vez de encurtar todas.",
+    "p2": "Não sabe por onde começar? Abra um modelo de saúde, produtividade, meditação ou esporte e ajuste. Use o cronômetro para ver quanto cada tarefa leva de verdade e, após uma semana, veja o calendário e mantenha o que deu certo na maioria dos dias."
   }
 }

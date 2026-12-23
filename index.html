@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="dark" data-dopabrain-theme="d" data-domain="rest">
+<html lang="en" data-theme="dark" data-dopabrain-theme="d" data-domain="rest">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" data-i18n="head.description" content="아침 루틴 관리 &amp; 생산성 앱. 가입 없이 브라우저에서 무료로 이용할 수 있어요.">
+    <meta name="description" data-i18n="head.description" content="Build a morning routine, run task timers, and keep completion history locally in your browser. Free, private, and no signup required.">
     <meta name="dateModified" content="2026-09-05">
-    <meta name="keywords" content="모닝루틴, 아침습관, 생산성, 루틴 관리, 타이머, 일상, 습관 형성">
     <meta name="theme-color" content="#14233A">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -18,19 +17,8 @@
     <meta property="og:image" content="https://dopabrain.com/portal/img/og/routine-planner.png">
     <meta property="og:url" content="https://dopabrain.com/routine-planner/">
     <link rel="canonical" href="https://dopabrain.com/routine-planner/">
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/routine-planner/?lang=ko">
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/routine-planner/">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/routine-planner/?lang=zh">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/routine-planner/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/routine-planner/?lang=ru">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/routine-planner/?lang=ja">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/routine-planner/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/routine-planner/?lang=pt">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/routine-planner/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/routine-planner/?lang=tr">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/routine-planner/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/routine-planner/?lang=fr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/routine-planner/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/routine-planner/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/routine-planner/">
     <meta property="og:site_name" content="DopaBrain">
 
     <!-- Schema.org WebApplication -->
@@ -98,7 +86,7 @@
     gtag('config', 'G-J8GSWM40TV');
     </script>
 
-    <title data-i18n="head.title">모닝 루틴 플래너 | DopaBrain</title>
+    <title data-i18n="head.title">Morning Routine Planner - Free Daily Schedule | DopaBrain</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
@@ -107,18 +95,19 @@
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
 <style>html:not([lang="en"]) [data-lang-only="en"]{display:none!important}</style>
+<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
 <body data-release-contract="routine-planner-trust-2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <div class="app-loader" id="app-loader">
         <div class="loader-spinner"></div>
     </div>
-    <a href="#main-content" class="skip-link" data-i18n="a11y.skip">본문으로 건너뛰기</a>
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
 
     <div class="container">
         <!-- Header -->
         <header class="header">
             <div class="header-top">
-                <h1 data-i18n="head.name">모닝 루틴 플래너</h1>
+                <h1 data-i18n="head.name">Morning Routine Planner</h1>
                 <div class="header-controls">
                     <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
                     <button id="lang-toggle" class="btn-icon" title="Language">🌐</button>
@@ -147,35 +136,35 @@
         <!-- Daily Quote -->
         <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/rest/routine-planner.svg" alt="" width="240" height="180"></div>
         <section class="quote-section">
-            <p id="daily-quote" class="daily-quote" data-i18n="routine.defaultQuote">✨ "하루를 목적 있게 시작하세요."</p>
-            <p class="privacy-note" data-i18n="routine.boundary">입력한 루틴은 이 브라우저에만 저장됩니다. AI 분석이나 성과 향상을 약속하지 않습니다.</p>
+            <p id="daily-quote" class="daily-quote" data-i18n="routine.defaultQuote">✨ "Start your day with purpose."</p>
+            <p class="privacy-note" data-i18n="routine.boundary">Your routine stays in this browser. This tool does not use AI or promise an outcome.</p>
         </section>
 
         <!-- Main Content -->
         <main class="main" id="main-content">
             <!-- Tabs -->
             <div class="tabs">
-                <button class="tab-btn active" data-tab="planner" data-i18n="tab.planner">📋 플래너</button>
-                <button class="tab-btn" data-tab="timer" data-i18n="tab.timer">⏱️ 타이머</button>
-                <button class="tab-btn" data-tab="calendar" data-i18n="tab.calendar">📅 캘린더</button>
-                <button class="tab-btn" data-tab="templates" data-i18n="tab.templates">⭐ 템플릿</button>
+                <button class="tab-btn active" data-tab="planner" data-i18n="tab.planner">📋 Planner</button>
+                <button class="tab-btn" data-tab="timer" data-i18n="tab.timer">⏱️ Timer</button>
+                <button class="tab-btn" data-tab="calendar" data-i18n="tab.calendar">📅 Calendar</button>
+                <button class="tab-btn" data-tab="templates" data-i18n="tab.templates">⭐ Templates</button>
             </div>
 
             <!-- Tab: Planner -->
             <div class="tab-content active" id="planner-tab">
                 <!-- Wake-up Time Selection -->
                 <section class="section">
-                    <h2 data-i18n="planner.wakeupTime">기상 시간</h2>
+                    <h2 data-i18n="planner.wakeupTime">Wake-up Time</h2>
                     <div class="time-input-group">
                         <input type="time" id="wakeup-time" value="06:00">
-                        <button id="save-wakeup-btn" class="btn-primary" data-i18n="button.save">저장</button>
+                        <button id="save-wakeup-btn" class="btn-primary" data-i18n="button.save">Save</button>
                     </div>
                 </section>
 
                 <!-- Progress Bar -->
                 <section class="section">
                     <div class="progress-info">
-                        <span data-i18n="planner.todayProgress">오늘 진행률</span>
+                        <span data-i18n="planner.todayProgress">Today's Progress</span>
                         <span id="progress-percent">0%</span>
                     </div>
                     <div class="progress-bar">
@@ -183,16 +172,16 @@
                     </div>
                     <div class="progress-stats">
                         <div class="stat">
-                            <span data-i18n="planner.completed">완료</span>
+                            <span data-i18n="planner.completed">Completed</span>
                             <span id="completed-count">0</span>
                         </div>
                         <div class="stat">
-                            <span data-i18n="planner.total">총</span>
+                            <span data-i18n="planner.total">Total</span>
                             <span id="total-count">0</span>
                         </div>
                         <div class="stat">
-                            <span data-i18n="planner.totalTime">소요시간</span>
-                            <span id="total-time">0분</span>
+                            <span data-i18n="planner.totalTime">Total Time</span>
+                            <span id="total-time">0 min</span>
                         </div>
                     </div>
                 </section>
@@ -200,34 +189,34 @@
                 <!-- Routine List -->
                 <section class="section">
                     <div class="section-header">
-                        <h2 data-i18n="planner.routines">아침 루틴</h2>
-                        <button id="add-routine-btn" class="btn-icon-text" data-i18n="button.add">+ 추가</button>
+                        <h2 data-i18n="planner.routines">Morning Routines</h2>
+                        <button id="add-routine-btn" class="btn-icon-text" data-i18n="button.add">+ Add</button>
                     </div>
 
                     <!-- Add Routine Form -->
                     <div id="add-routine-form" class="routine-form hidden">
-                        <input type="text" id="routine-name" placeholder="루틴 이름" data-i18n-placeholder="planner.routineName">
-                        <input type="number" id="routine-duration" min="1" max="180" value="15" placeholder="분">
+                        <input type="text" id="routine-name" placeholder="Routine name" data-i18n-placeholder="planner.routineName">
+                        <input type="number" id="routine-duration" min="1" max="180" value="15" placeholder="Min">
                         <select id="routine-icon">
-                            <option value="☀️">☀️ 햇살</option>
-                            <option value="🚿">🚿 샤워</option>
-                            <option value="🍳">🍳 아침식사</option>
-                            <option value="📱">📱 핸드폰</option>
-                            <option value="🧘">🧘 명상</option>
-                            <option value="🏃">🏃 운동</option>
-                            <option value="📖">📖 독서</option>
-                            <option value="✍️">✍️ 일지</option>
-                            <option value="💄">💄 화장</option>
-                            <option value="👔">👔 옷차림</option>
-                            <option value="🧠">🧠 학습</option>
-                            <option value="💼">💼 일준비</option>
-                            <option value="🎵">🎵 음악</option>
-                            <option value="🌱">🌱 스트레칭</option>
-                            <option value="📝">📝 계획</option>
+                            <option value="☀️">☀️ Sunlight</option>
+                            <option value="🚿">🚿 Shower</option>
+                            <option value="🍳">🍳 Breakfast</option>
+                            <option value="📱">📱 Phone</option>
+                            <option value="🧘">🧘 Meditation</option>
+                            <option value="🏃">🏃 Exercise</option>
+                            <option value="📖">📖 Reading</option>
+                            <option value="✍️">✍️ Journal</option>
+                            <option value="💄">💄 Makeup</option>
+                            <option value="👔">👔 Getting dressed</option>
+                            <option value="🧠">🧠 Study</option>
+                            <option value="💼">💼 Work prep</option>
+                            <option value="🎵">🎵 Music</option>
+                            <option value="🌱">🌱 Stretching</option>
+                            <option value="📝">📝 Planning</option>
                         </select>
                         <div class="form-buttons">
-                            <button id="add-routine-confirm" class="btn-primary" data-i18n="button.add">+ 추가</button>
-                            <button id="add-routine-cancel" class="btn-secondary" data-i18n="button.cancel">취소</button>
+                            <button id="add-routine-confirm" class="btn-primary" data-i18n="button.add">+ Add</button>
+                            <button id="add-routine-cancel" class="btn-secondary" data-i18n="button.cancel">Cancel</button>
                         </div>
                     </div>
 
@@ -244,19 +233,19 @@
                 <section class="section">
                     <div class="timer-container">
                         <div id="timer-display" class="timer-display">00:00</div>
-                        <div id="current-routine" class="current-routine" data-i18n="routine.noneSelected">선택된 루틴 없음</div>
+                        <div id="current-routine" class="current-routine" data-i18n="routine.noneSelected">No routine selected</div>
 
                         <div class="timer-controls">
-                            <button id="timer-start-btn" class="btn-primary-large" data-i18n="button.start">시작</button>
-                            <button id="timer-pause-btn" class="btn-secondary-large hidden" data-i18n="button.pause">일시중지</button>
-                            <button id="timer-reset-btn" class="btn-secondary" data-i18n="button.reset">리셋</button>
-                            <button id="timer-next-btn" class="btn-primary" data-i18n="button.next">다음 루틴</button>
+                            <button id="timer-start-btn" class="btn-primary-large" data-i18n="button.start">Start</button>
+                            <button id="timer-pause-btn" class="btn-secondary-large hidden" data-i18n="button.pause">Pause</button>
+                            <button id="timer-reset-btn" class="btn-secondary" data-i18n="button.reset">Reset</button>
+                            <button id="timer-next-btn" class="btn-primary" data-i18n="button.next">Next Routine</button>
                         </div>
 
                         <div class="timer-select">
-                            <label data-i18n="timer.selectRoutine">루틴 선택</label>
+                            <label data-i18n="timer.selectRoutine">Select Routine</label>
                             <select id="timer-routine-select">
-                                <option value="" data-i18n="routine.none">-- 없음 --</option>
+                                <option value="" data-i18n="routine.none">-- None --</option>
                             </select>
                         </div>
                     </div>
@@ -268,49 +257,49 @@
                 <section class="section">
                     <div class="calendar-header">
                         <button id="prev-week" class="btn-icon">◀</button>
-                        <h2 id="week-display" data-i18n="routine.weeklyGoal">주간 달성</h2>
+                        <h2 id="week-display" data-i18n="routine.weeklyGoal">Weekly Progress</h2>
                         <button id="next-week" class="btn-icon">▶</button>
                     </div>
 
                     <div class="week-calendar">
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.mon">월</div>
+                            <div class="day-label" data-i18n="calendar.mon">Mon</div>
                             <div class="day-number">1</div>
                             <input type="checkbox" class="day-check" data-day="1">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.tue">화</div>
+                            <div class="day-label" data-i18n="calendar.tue">Tue</div>
                             <div class="day-number">2</div>
                             <input type="checkbox" class="day-check" data-day="2">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.wed">수</div>
+                            <div class="day-label" data-i18n="calendar.wed">Wed</div>
                             <div class="day-number">3</div>
                             <input type="checkbox" class="day-check" data-day="3">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.thu">목</div>
+                            <div class="day-label" data-i18n="calendar.thu">Thu</div>
                             <div class="day-number">4</div>
                             <input type="checkbox" class="day-check" data-day="4">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.fri">금</div>
+                            <div class="day-label" data-i18n="calendar.fri">Fri</div>
                             <div class="day-number">5</div>
                             <input type="checkbox" class="day-check" data-day="5">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.sat">토</div>
+                            <div class="day-label" data-i18n="calendar.sat">Sat</div>
                             <div class="day-number">6</div>
                             <input type="checkbox" class="day-check" data-day="6">
                             <span class="checkmark"></span>
                         </div>
                         <div class="day-card">
-                            <div class="day-label" data-i18n="calendar.sun">일</div>
+                            <div class="day-label" data-i18n="calendar.sun">Sun</div>
                             <div class="day-number">7</div>
                             <input type="checkbox" class="day-check" data-day="7">
                             <span class="checkmark"></span>
@@ -319,12 +308,12 @@
 
                     <div class="calendar-stats">
                         <div class="stat-box">
-                            <span data-i18n="calendar.streak">연속 달성</span>
-                            <span id="streak-count" class="stat-value">0일</span>
+                            <span data-i18n="calendar.streak">Streak</span>
+                            <span id="streak-count" class="stat-value">0 days</span>
                         </div>
                         <div class="stat-box">
-                            <span data-i18n="calendar.weeklyTotal">이번 주</span>
-                            <span id="weekly-total" class="stat-value">0일</span>
+                            <span data-i18n="calendar.weeklyTotal">This Week</span>
+                            <span id="weekly-total" class="stat-value">0 days</span>
                         </div>
                     </div>
                 </section>
@@ -333,73 +322,74 @@
             <!-- Tab: Templates -->
             <div class="tab-content" id="templates-tab">
                 <section class="section">
-                    <h2 data-i18n="templates.title">루틴 템플릿</h2>
-                    <p data-i18n="templates.description">아래 템플릿을 선택하면 자동으로 루틴이 설정됩니다.</p>
+                    <h2 data-i18n="templates.title">Routine Templates</h2>
+                    <p data-i18n="templates.description">Select a template below to automatically set up your routines.</p>
 
                     <div class="templates-grid">
                         <!-- Health Template -->
                         <div class="template-card">
                             <div class="template-icon">💪</div>
-                            <h3 data-i18n="template.health">건강형</h3>
-                            <p data-i18n="template.healthDesc">운동과 영양 중심</p>
-                            <button class="btn-template" data-template="health" data-i18n="button.use">사용</button>
+                            <h3 data-i18n="template.health">Health</h3>
+                            <p data-i18n="template.healthDesc">Focus on exercise and nutrition</p>
+                            <button class="btn-template" data-template="health" data-i18n="button.use">Use</button>
                         </div>
 
                         <!-- Productivity Template -->
                         <div class="template-card">
                             <div class="template-icon">🚀</div>
-                            <h3 data-i18n="template.productivity">생산성형</h3>
-                            <p data-i18n="template.productivityDesc">효율성과 계획 중심</p>
-                            <button class="btn-template" data-template="productivity" data-i18n="button.use">사용</button>
+                            <h3 data-i18n="template.productivity">Productivity</h3>
+                            <p data-i18n="template.productivityDesc">Focus on efficiency and planning</p>
+                            <button class="btn-template" data-template="productivity" data-i18n="button.use">Use</button>
                         </div>
 
                         <!-- Meditation Template -->
                         <div class="template-card">
                             <div class="template-icon">🧘</div>
-                            <h3 data-i18n="template.meditation">명상형</h3>
-                            <p data-i18n="template.meditationDesc">마음 챙김과 여유</p>
-                            <button class="btn-template" data-template="meditation" data-i18n="button.use">사용</button>
+                            <h3 data-i18n="template.meditation">Meditation</h3>
+                            <p data-i18n="template.meditationDesc">Focus on mindfulness and relaxation</p>
+                            <button class="btn-template" data-template="meditation" data-i18n="button.use">Use</button>
                         </div>
 
                         <!-- Sport Template -->
                         <div class="template-card">
                             <div class="template-icon">🏋️</div>
-                            <h3 data-i18n="template.sport">운동형</h3>
-                            <p data-i18n="template.sportDesc">운동 최우선</p>
-                            <button class="btn-template" data-template="sport" data-i18n="button.use">사용</button>
+                            <h3 data-i18n="template.sport">Sport</h3>
+                            <p data-i18n="template.sportDesc">Focus on exercise first</p>
+                            <button class="btn-template" data-template="sport" data-i18n="button.use">Use</button>
                         </div>
                     </div>
                 </section>
             </div>
-        </main>
+        <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">How to build a morning routine that fits</h2><p data-i18n="help.p1">Set your wake-up time, then add only what you really do before leaving, with honest minutes for each task. The total shows whether it fits. If it does not, remove a task instead of shortening every one.</p><p data-i18n="help.p2">Not sure where to begin? Load a template for health, productivity, meditation or sport and change it. Run the timer to see how long each task truly takes, then check the calendar after a week and keep what you managed on most days.</p></section>
+</main>
 
         <!-- Settings Modal -->
         <div id="settings-modal" class="modal hidden">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h2 data-i18n="settings.title">설정</h2>
+                    <h2 data-i18n="settings.title">Settings</h2>
                     <button id="close-settings" class="btn-icon">✕</button>
                 </div>
 
                 <div class="modal-body">
                     <div class="setting-item">
-                        <label data-i18n="settings.notifications">알림</label>
+                        <label data-i18n="settings.notifications">Notifications</label>
                         <input type="checkbox" id="notification-toggle" class="toggle-switch">
                     </div>
 
                     <div class="setting-item">
-                        <label data-i18n="settings.shareCard">루틴 카드 공유</label>
-                        <button id="share-card-btn" class="btn-secondary" data-i18n="button.create">생성</button>
+                        <label data-i18n="settings.shareCard">Share Routine Card</label>
+                        <button id="share-card-btn" class="btn-secondary" data-i18n="button.create">Create</button>
                     </div>
 
                     <div class="setting-item">
-                        <label data-i18n="settings.export">데이터 내보내기</label>
-                        <button id="export-btn" class="btn-secondary" data-i18n="button.export">내보내기</button>
+                        <label data-i18n="settings.export">Export Data</label>
+                        <button id="export-btn" class="btn-secondary" data-i18n="button.export">Export</button>
                     </div>
 
                     <div class="setting-item">
-                        <label data-i18n="settings.clearData">데이터 초기화</label>
-                        <button id="clear-btn" class="btn-danger" data-i18n="button.clear">초기화</button>
+                        <label data-i18n="settings.clearData">Clear Data</label>
+                        <button id="clear-btn" class="btn-danger" data-i18n="button.clear">Clear</button>
                     </div>
                 </div>
             </div>
@@ -409,7 +399,7 @@
         <div id="share-modal" class="modal hidden">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h2 data-i18n="share.title">나의 모닝루틴</h2>
+                    <h2 data-i18n="share.title">My Morning Routine</h2>
                     <button id="close-share" class="btn-icon">✕</button>
                 </div>
 
@@ -418,8 +408,8 @@
                 </div>
 
                 <div class="modal-buttons">
-                    <button id="download-card-btn" class="btn-primary" data-i18n="button.download">다운로드</button>
-                    <button id="copy-card-btn" class="btn-secondary" data-i18n="button.copy">복사</button>
+                    <button id="download-card-btn" class="btn-primary" data-i18n="button.download">Download</button>
+                    <button id="copy-card-btn" class="btn-secondary" data-i18n="button.copy">Copy</button>
                 </div>
             </div>
         </div>
@@ -430,7 +420,7 @@
 
     <!-- Related Articles & Portal Link -->
     <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
-      <p data-lang-only="en" style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 <span data-i18n="guide.articles">관련 글</span></p>
+      <p data-lang-only="en" style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 <span data-i18n="guide.articles">Related article</span></p>
       <div style="display:flex;flex-direction:column;gap:6px">
         <a href="/portal/blog/en/routine-planner-guide.html" data-lang-only="en" data-routine-related style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Daily Routine Planner Guide - Build Better Habits</a>
       </div>
@@ -438,10 +428,10 @@
     </nav>
 
     <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
-      <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">더 많은 콘텐츠</h3>
+      <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">More to Explore</h3>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-        <a href="/pomodoro-timer/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⏱️</span><span data-i18n="related.pomodoroTimer" style="font-size:12px;font-weight:600;color:#a0a0b8;">포모도로 타이머</span></a>
-        <a href="/habit-tracker/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📋</span><span data-i18n="related.habitTracker" style="font-size:12px;font-weight:600;color:#a0a0b8;">습관 트래커</span></a>
+        <a href="/pomodoro-timer/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⏱️</span><span data-i18n="related.pomodoroTimer" style="font-size:12px;font-weight:600;color:#a0a0b8;">Pomodoro Timer</span></a>
+        <a href="/habit-tracker/" data-routine-related style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📋</span><span data-i18n="related.habitTracker" style="font-size:12px;font-weight:600;color:#a0a0b8;">Habit Tracker</span></a>
       </div>
     </div>
 
