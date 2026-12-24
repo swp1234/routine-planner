@@ -83,6 +83,8 @@ class RoutineApp {
         this.displayDailyQuote();
         this.registerServiceWorker();
         trackRoutineStage('routine_planner_view');
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) this.timerTick(); });
+        window.addEventListener('pageshow', () => this.timerTick());
     }
 
     /* ============================================================
@@ -201,7 +203,10 @@ class RoutineApp {
         });
 
         // Language change event
-        window.addEventListener('languageChanged', () => this.updateUI());
+        window.addEventListener('languageChanged', () => {
+            this.updateUI();
+            if (!this.timerRestored) { this.timerRestored = true; this.restoreTimer(); }
+        });
     }
 
     setupThemeToggle() {
@@ -436,7 +441,7 @@ class RoutineApp {
         if (routine) {
             this.currentTimerRoutine = routine;
             document.getElementById('current-routine').textContent = routine.icon + ' ' + routine.name;
-            this.timerRemaining = routine.duration * 60; // Convert to seconds
+            this.setTimerRemaining(routine.duration * 60);
             this.updateTimerDisplay();
         }
     }
@@ -450,23 +455,61 @@ class RoutineApp {
         if (this.timerRunning) return;
 
         this.timerRunning = true;
+        this.timerRestored = true;
         trackRoutineStage('routine_timer_start');
         document.getElementById('timer-start-btn').classList.add('hidden');
         document.getElementById('timer-pause-btn').classList.remove('hidden');
 
-        this.timerInterval = setInterval(() => {
-            if (this.timerRemaining > 0) {
-                this.timerRemaining--;
-                this.updateTimerDisplay();
-            } else {
-                this.completeRoutine();
-            }
-        }, 1000);
+        this.setTimerRemaining(this.timerRemaining);
+        this.timerInterval = setInterval(() => this.timerTick(), 1000);
+    }
+
+    // The end time is kept, not a count: phones stop the page while the screen is off.
+    setTimerRemaining(seconds) {
+        this.timerRemaining = seconds;
+        this.timerEnd = Date.now() + seconds * 1000;
+        this.saveTimer();
+    }
+
+    timerTick() {
+        if (!this.timerRunning) return;
+        this.timerRemaining = Math.max(0, Math.ceil((this.timerEnd - Date.now()) / 1000));
+        this.updateTimerDisplay();
+        if (this.timerRemaining === 0) this.completeRoutine();
+    }
+
+    // A running timer survives a reload or a page the phone has closed.
+    saveTimer() {
+        try {
+            if (this.timerRunning && this.currentTimerRoutine) localStorage.setItem('routineTimer', JSON.stringify({ id: this.currentTimerRoutine.id, end: this.timerEnd }));
+            else localStorage.removeItem('routineTimer');
+        } catch (e) {}
+    }
+
+    restoreTimer() {
+        let saved = null;
+        try { saved = JSON.parse(localStorage.getItem('routineTimer')); } catch (e) {}
+        const routine = saved && this.routines.find(r => r.id === saved.id);
+        if (!routine || !(saved.end > 0) || Date.now() - saved.end > 12 * 3600000) {
+            this.saveTimer();
+            return;
+        }
+        document.getElementById('timer-routine-select').value = routine.id;
+        this.selectTimerRoutine(routine.id);
+        this.timerRunning = true;
+        this.timerEnd = saved.end;
+        document.getElementById('timer-start-btn').classList.add('hidden');
+        document.getElementById('timer-pause-btn').classList.remove('hidden');
+        this.saveTimer();
+        this.timerInterval = setInterval(() => this.timerTick(), 1000);
+        this.timerTick();
     }
 
     pauseTimer() {
+        if (this.timerRunning) this.timerRemaining = Math.max(0, Math.ceil((this.timerEnd - Date.now()) / 1000));
         this.timerRunning = false;
         clearInterval(this.timerInterval);
+        this.saveTimer();
         document.getElementById('timer-start-btn').classList.remove('hidden');
         document.getElementById('timer-pause-btn').classList.add('hidden');
     }
