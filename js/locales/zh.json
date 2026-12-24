@@ -41,7 +41,7 @@
   },
   "templates": {
     "title": "例程模板",
-    "description": "选择下面的模板，将自动设置您的例程。"
+    "description": "选择下面的模板，将自动设置你的例程。"
   },
   "template": {
     "health": "健康型",

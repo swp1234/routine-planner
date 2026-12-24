@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Morgen-Routine-Planer",
-    "description": "Produktivitäts-App zur systematischen Verwaltung Ihrer Morgenroutine"
+    "description": "Produktivitäts-App zur systematischen Planung deiner Morgenroutine"
   },
   "tab": {
     "planner": "📋 Planer",
@@ -41,7 +41,7 @@
   },
   "templates": {
     "title": "Routine-Vorlagen",
-    "description": "Wählen Sie unten eine Vorlage aus, um Ihre Routinen automatisch einzurichten."
+    "description": "Wähle unten eine Vorlage, und deine Routinen werden automatisch eingerichtet."
   },
   "template": {
     "health": "Gesundheit",
@@ -79,12 +79,12 @@
     "copy": "Kopieren"
   },
   "quotes": [
-    "✨ Ihr Morgen bestimmt Ihren Tag.",
+    "✨ Dein Morgen bestimmt deinen Tag.",
     "🌅 Der frühe Vogel fängt den Wurm.",
     "💪 Kleine Routinen schaffen großen Erfolg.",
     "🎯 Planung ist der erste Schritt zum Erfolg.",
-    "🌟 Beginnen Sie jeden Tag mit neuen Möglichkeiten.",
-    "☀️ Ihre Morgengewohnheiten prägen Ihr Schicksal.",
+    "🌟 Beginne jeden Tag mit neuen Möglichkeiten.",
+    "☀️ Deine Morgengewohnheiten prägen dein Leben.",
     "🚀 Die heutige Investition ist der morgige Erfolg.",
     "🧘 Seelenfrieden ist der Anfang von allem.",
     "📈 Konsistenz überwindet alles.",
