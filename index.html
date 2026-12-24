@@ -111,7 +111,7 @@
                 <div class="header-controls">
                     <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
                     <button id="lang-toggle" class="btn-icon" title="Language">🌐</button>
-                    <button class="btn-icon share-btn" onclick="shareApp()" title="Share">🔗</button>
+                    <button class="btn-icon share-btn" onclick="shareApp(this)" title="Share">🔗</button>
                     <button id="settings-toggle" class="btn-icon" title="Settings">⚙️</button>
                 </div>
             </div>
@@ -416,7 +416,8 @@
     </div>
 
     <script src="js/i18n.js"></script>
-    <script src="js/app.js"></script>
+    <script src="/portal/js/save-share.js?v=2" defer></script>
+    <script src="js/app.js?v=20261225"></script>
 
     <!-- Related Articles & Portal Link -->
     <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">

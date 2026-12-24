@@ -36,14 +36,29 @@ function shareURL() {
     return url.href;
 }
 
-async function shareApp() {
+// Say on the pressed button that the text was copied.
+function showCopied(button) {
+    if (!button || button.dataset.copied) return;
+    const label = button.innerHTML;
+    button.dataset.copied = '1';
+    button.textContent = '✓ ' + i18n.t('shareCard.copied');
+    setTimeout(() => { button.innerHTML = label; delete button.dataset.copied; }, 2000);
+}
+
+async function shareApp(button) {
     const data = { title: document.title, url: shareURL() };
-    try {
-        if (navigator.share) await navigator.share(data);
-        else await navigator.clipboard.writeText(data.url);
+    if (navigator.share) {
+        try {
+            await navigator.share(data);
+            trackRoutineStage('routine_share_success');
+            return;
+        } catch (error) {
+            if (error && error.name === 'AbortError') return;
+        }
+    }
+    if (await SaveShare.copy(data.url)) {
+        showCopied(button);
         trackRoutineStage('routine_share_success');
-    } catch (error) {
-        // Cancellation and clipboard denial are not successful shares.
     }
 }
 
@@ -695,10 +710,9 @@ class RoutineApp {
     }
 
     downloadShareCard() {
-        const card = document.getElementById('share-card');
         const canvas = document.createElement('canvas');
         canvas.width = 600;
-        canvas.height = 800;
+        canvas.height = 270 + this.routines.length * 50;
         const ctx = canvas.getContext('2d');
 
         // Background
@@ -714,7 +728,7 @@ class RoutineApp {
         ctx.fillStyle = '#f1c40f';
         ctx.font = 'bold 32px Arial';
         ctx.textAlign = 'center';
-        ctx.fillText('✨ My Morning Routine', canvas.width / 2, 80);
+        ctx.fillText('✨ ' + i18n.t('shareCard.headerText'), canvas.width / 2, 86, 520);
 
         // Content
         ctx.fillStyle = '#ffffff';
@@ -723,26 +737,24 @@ class RoutineApp {
         let y = 150;
 
         this.routines.forEach(routine => {
-            ctx.fillText(routine.icon + ' ' + routine.name + ' - ' + routine.duration + '분', 60, y);
+            ctx.fillText(routine.icon + ' ' + routine.name + ' - ' + routine.duration + i18n.t('unit.minute'), 60, y, 480);
             y += 50;
         });
 
-        const canvas2Image = canvas.toDataURL('image/png');
-        const a = document.createElement('a');
-        a.href = canvas2Image;
-        a.download = 'my-morning-routine.png';
-        a.click();
+        const total = this.routines.reduce((sum, routine) => sum + routine.duration, 0);
+        ctx.fillStyle = '#f1c40f';
+        ctx.fillText(i18n.t('shareCard.wakeupLabel') + ': ' + this.wakeupTime, 60, y + 20, 480);
+        ctx.fillText(i18n.t('shareCard.totalTime') + ': ' + total + i18n.t('unit.minute'), 60, y + 55, 480);
+
+        SaveShare.download(SaveShare.png(canvas), 'my-morning-routine.png');
         trackRoutineStage('routine_share_success');
     }
 
     async copyShareCard() {
         const text = this.routines.map(r => r.icon + ' ' + r.name + ' (' + r.duration + i18n.t('unit.minute') + ')').join('\n');
-        try {
-            await navigator.clipboard.writeText(i18n.t('shareCard.headerText') + ':\n\n' + text + '\n\n' + i18n.t('shareCard.wakeupLabel') + ': ' + this.wakeupTime);
-            this.notify(i18n.t('shareCard.copied') + '!');
+        if (await SaveShare.copy(i18n.t('shareCard.headerText') + ':\n\n' + text + '\n\n' + i18n.t('shareCard.wakeupLabel') + ': ' + this.wakeupTime)) {
+            showCopied(document.getElementById('copy-card-btn'));
             trackRoutineStage('routine_share_success');
-        } catch (error) {
-            // Clipboard denial is not a successful share.
         }
     }
 
