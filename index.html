@@ -154,9 +154,9 @@
             <div class="tab-content active" id="planner-tab">
                 <!-- Wake-up Time Selection -->
                 <section class="section">
-                    <h2 data-i18n="planner.wakeupTime">Wake-up Time</h2>
+                    <h2 id="wakeup-title" data-i18n="planner.wakeupTime">Wake-up Time</h2>
                     <div class="time-input-group">
-                        <input type="time" id="wakeup-time" value="06:00">
+                        <input type="time" id="wakeup-time" aria-labelledby="wakeup-title" value="06:00">
                         <button id="save-wakeup-btn" class="btn-primary" data-i18n="button.save">Save</button>
                     </div>
                 </section>
