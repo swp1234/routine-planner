@@ -1221,3 +1221,13 @@ html[data-domain="rest"] .dx-stage { width: min(42%, 170px); margin: 4px auto -6
     .header h1 { font-size: 17px; min-width: 0; overflow-wrap: anywhere; }
     .header-top { gap: 6px; }
 }
+
+/* First screen: the routine list comes before the totals. "body" makes this stronger than the shared rule, which loads later. */
+html[data-domain="rest"] body .dx-stage { width: 128px; margin: 4px auto 0; }
+.quote-section { margin: 0 16px 8px; padding: 0; }
+#planner-tab.active { display: flex; flex-direction: column; }
+#planner-tab > .section:nth-of-type(2) { order: 1; }
+.routine-empty { display: grid; justify-items: center; gap: 12px; padding: 8px 0 4px; text-align: center; list-style: none; }
+.routine-empty .btn-primary { min-height: 48px; }
+.tabs { flex-wrap: wrap; }
+.tab-btn { flex: 1 1 auto; overflow: visible; }

@@ -317,7 +317,15 @@ class RoutineApp {
         list.innerHTML = '';
 
         if (this.routines.length === 0) {
-            list.innerHTML = '<li style="text-align: center; color: var(--color-text-secondary); padding: 20px;">' + i18n.t('noRoutines') + '</li>';
+            const empty = document.createElement('li');
+            const open = document.createElement('button');
+            empty.className = 'routine-empty';
+            open.type = 'button';
+            open.className = 'btn-primary';
+            open.textContent = i18n.t('tab.templates');
+            open.addEventListener('click', () => document.querySelector('.tab-btn[data-tab="templates"]').click());
+            empty.append(i18n.t('noRoutines'), open);
+            list.replaceChildren(empty);
             return;
         }
 
