@@ -29,7 +29,9 @@
     <meta property="og:site_name" content="DopaBrain">
 
     <!-- Schema.org WebApplication -->
-    <script type="application/ld+json">
+    <script>/* A browser that blocks site storage gets a temporary one, so the page still works. */
+(function(){['localStorage','sessionStorage'].forEach(function(n){try{if(window[n])return}catch(e){}var d=Object.create(null);Object.defineProperty(window,n,{configurable:true,value:{getItem:function(k){return k in d?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d=Object.create(null)},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}})})})()</script>
+<script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "WebApplication",
