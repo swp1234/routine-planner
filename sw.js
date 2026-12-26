@@ -1,4 +1,4 @@
-const CACHE = 'routine-planner-v15-store';
+const CACHE = 'routine-planner-v16-offline';
 const ASSETS = ['./', './index.html', './manifest.json', './css/style.css', './js/app.js', './js/i18n.js',
   ...['ko','en','ja','zh','es','pt','id','tr','de','fr','hi','ru'].map((lang) => `./js/locales/${lang}.json`),
   './icon-192.svg', './icon-512.svg'];
@@ -22,5 +22,5 @@ self.addEventListener('fetch', (event) => {
     const copy = response.clone();
     event.waitUntil(caches.open(CACHE).then((cache) => cache.put(event.request, copy)));
     return response;
-  }).catch(() => caches.match(event.request).then((cached) => cached || caches.match('./index.html'))));
+  }).catch(() => caches.match(event.request, { ignoreSearch: true }).then((cached) => cached || (event.request.mode === 'navigate' ? caches.match('./index.html') : Response.error()))));
 });
