@@ -1231,3 +1231,4 @@ html[data-domain="rest"] body .dx-stage { width: 128px; margin: 4px auto 0; }
 .routine-empty .btn-primary { min-height: 48px; }
 .tabs { flex-wrap: wrap; }
 .tab-btn { flex: 1 1 auto; overflow: visible; }
+[data-theme="light"] :is(.btn-primary,.btn-primary-large,.btn-icon-text){color:#0f0f23}

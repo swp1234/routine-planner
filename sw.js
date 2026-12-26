@@ -1,4 +1,4 @@
-const CACHE = 'routine-planner-v13-first';
+const CACHE = 'routine-planner-v14-light';
 const ASSETS = ['./', './index.html', './manifest.json', './css/style.css', './js/app.js', './js/i18n.js',
   ...['ko','en','ja','zh','es','pt','id','tr','de','fr','hi','ru'].map((lang) => `./js/locales/${lang}.json`),
   './icon-192.svg', './icon-512.svg'];
